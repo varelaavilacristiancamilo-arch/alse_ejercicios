@@ -3,8 +3,9 @@ using namespace std;
 double mcd(double num1, double num2){
     double num1=23;
     double num2=3;
+    double sum=num1+num2;
 }
-return num2;
+return sum;
 
 
 int main(){
@@ -20,7 +21,7 @@ int main(){
         cout<< "otro"<<endl;
         cin>>r;
 
-    cout<<"el mcd es "<<mcd(num1,num2)<<endl;
+    cout<<"el mcd es "<<mcd(num1, num2)<<endl;
 
     }
 
